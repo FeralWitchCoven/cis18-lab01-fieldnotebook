@@ -22,3 +22,17 @@ Adding the describeAll() method introduces delegation into the composition at co
    stops being a slogan.
 
 We should have programmed the Describable interface for all things in FieldNotebook. By not doing this, we have locked ourselves out of adding a WeatherNote as another Observable in FieldNotebook because it is coupled with Sighting.
+
+# Part D
+
+5. Where it is (class and method)
+
+the class WeatherNote is not implemented in main()
+
+6. What breaks when the program grows: be concrete, invent a plausible new requirement
+
+To implement WeatherNote into the program, I'll need to go through and change multiple classes and methods to fit it. I will possibly require multiple new methods and classes to fit it into the program after the changes are implemented.
+
+7. Your guess at how you would fix it, in plain English, no pattern names required
+
+Going through with the changes that you made would've made it slightly easier in implementing WeatherNote.
