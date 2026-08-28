@@ -24,6 +24,9 @@ public class FieldNotebookApp {
         nb.sightingsOver(2).stream().map(Sighting::describe)
                 .collect(Collectors.toList())
         );
+        System.out.println("----");
+        new WeatherNote(LocalDate.of(2026, 3, 14), 40.0, "Sunny");
+        nb.describeAll();
 
     }
 }
